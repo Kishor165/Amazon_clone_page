@@ -72,7 +72,6 @@ No commercial use is intended.
 
 
 ## 👨‍💻 Author
-
 **Kishor Kumar**
 * GitHub: https://github.com/Kishor165
 * LinkedIn: https://linkedin.com/in/kishorkumar28
